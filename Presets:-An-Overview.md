@@ -1,6 +1,6 @@
 ## What are Presets?
 
-Presets are KCT's new way of handling settings. They make it easier for players to adapt KCT to their specific play styles on a per-savegame basis. Additionally, the system allows other mods, such as [RP-0](http://forum.kerbalspaceprogram.com/threads/103196-0-90-Realistic-Progression-Zero-%28RP-0%29-Lightweight-RealismOverhaul-career-v0-33-6-June-2015), to include recommended settings without overwriting any files.
+Presets are KCT's new way of handling settings. They make it easier for players to adapt KCT to their specific play styles on a per-savegame basis. Additionally, the system allows other mods, such as [RP-0](https://forum.kerbalspaceprogram.com/index.php?/topic/190040-rp-1-realistic-progression-one-v1103-for-ksp-110-2021-07-11/), to include recommended settings without overwriting any files.
 
 **In short, Presets are a new settings system that make it easier to play how you like.**
 
