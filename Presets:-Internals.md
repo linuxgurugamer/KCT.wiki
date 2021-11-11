@@ -8,7 +8,7 @@ Below I provide an example of the standard structure of a Preset file. You can u
 
 The Header contains the options presented in the GUI for saving a new Preset, and an additional "allowDeletion = true/false" element. This cannot be altered in the GUI and is what controls whether or not a new Preset can be made with the same shortName. **It does not prevent actual deletion of the file!**
 
-The three nodes (KCT_Preset_General, KCT_Preset_Time, and KCT_Preset_Formula) correspond pretty clearly to the three sections of the Settings GUI, so I won't cover them again here. They also correspond exactly to the classes that contain that information in the [KCT_PresetManager.cs](https://github.com/magico13/KCT/blob/development/Kerbal_Construction_Time/KCT_PresetManager.cs) file.
+The three nodes (KCT_Preset_General, KCT_Preset_Time, and KCT_Preset_Formula) correspond pretty clearly to the three sections of the Settings GUI, so I won't cover them again here. They also correspond exactly to the classes that contain that information in the [KCT_PresetManager.cs](https://github.com/linuxgurugamer/KCT/blob/development/Kerbal_Construction_Time/KCT_PresetManager.cs) file.
 
 ````
 KCT_Preset
